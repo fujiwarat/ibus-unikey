@@ -1,3 +1,4 @@
+#include <cstdlib>
 #if !defined (__IBUS_UNIKEY_CONFIG_H__)
 #define __IBUS_UNIKEY_CONFIG_H__
 
